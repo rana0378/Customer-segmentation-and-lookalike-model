@@ -86,6 +86,22 @@ lowest Davies-Bouldin Index.
 | Similarity metric | Cosine Similarity |
 | Lookalike recommendations | Top 3 |
 
+### Interpretation of Results
+
+The selected K-Means configuration contains
+10 customer clusters.
+
+The Silhouette Score of 0.261 indicates relatively
+weak separation between clusters, suggesting that
+some customer segments overlap.
+
+The lookalike model demonstrates similarity-based
+customer recommendations using cosine similarity.
+
+Further experiments with alternative features,
+cluster configurations and recommendation methods
+may improve the quality of the results.
+
 ## Technologies Used
 
 - Python
